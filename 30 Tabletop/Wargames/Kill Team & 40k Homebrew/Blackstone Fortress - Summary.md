@@ -17,9 +17,23 @@ One consolidated overview of everything I've written about Blackstone Fortress. 
 ## 1. House rules
 
 - **Maglev portal escape:** To call the maglev transport, roll a D12 action die. On a fail, that portal is locked as an escape route. The last remaining portal is an automatic success. Hostiles can still appear from locked portals.
-- **Chaos Space Marine save:** A save is a 17+ on a D20.
-- **Resource card limit:** Only one Resource Card per Hero or Hostile action. Passive and persistent resources are exempt.
-- **AI targeting:** If an AI ranged attack has several non-adjacent valid targets, targets not in cover come first, even when a closer Explorer is behind cover.
+- **Chaos Space Marine toughness fix:** 
+	- Always counts as being behind cover. Can be cancelled with Aim.
+	- Marines attempt to use spaces that dont contain cover
+- Negavolt Cultists toughness fix:
+	- A Negavolt cultist in a space or adjacent to a space containing another Negavolt Cultists counts as being in cover. Can be cancelled with Aim.
+	- Negavolt cultists spread out when they move.
+- Beastmen toughness fix:
+	- 3 Wounds: Only suffer 2 wounds per Grevious wound.
+- **Resource card limit:** Only one Resource Card per Hero or Hostile action. Passive and persistent resources are exempt. See below.
+- **AI targeting:** If an AI ranged attack has several non-adjacent valid targets, targets not in cover come first, even when a closer Explorer is behind cover. Basically don't act stupid.
+- Subtract X from the reinforcement roll if no enemies are present. Increase the number every round that there are no enemies.
+
+## Managing 3-5 players
+As long as the number of player actions are the same, it should work.
+3 Players: Players may take 2 Destiny dice each. Select one discarded destiny die and reroll it, adding it to the pool regardless if it matches.
+5 Players: 4 activation/destiny dice need to be sacrificed each round.
+
 
 ## 2. Mission design ideas
 
@@ -48,6 +62,8 @@ One consolidated overview of everything I've written about Blackstone Fortress. 
 - Closest to heroes
 - Scattered/Random
 - Closest to Search tokens
+- No reinforcements, double starting units
+- No reinforcements, Drones replace once units are dead
 
 **Exit types**
 - Farthest point.
@@ -56,6 +72,7 @@ One consolidated overview of everything I've written about Blackstone Fortress. 
 - The start zone.
 - Closeable exits to stem reinforcements, return to start
 - Increasing chances when searched, big wave when found. Second last fail triggers wave because Last one is automatically it.
+- Each test to find a Maglev closes it on a fail. Increasing chances. Last one is it.
 
 **Enemy effect triggers**
 - When a hero moves adjacent.
@@ -114,6 +131,7 @@ From my Cursed City rework, these are the reasons I think Blackstone works bette
 - High activation dice rolls feel special.
 - Abilities that change enemy movement.
 - Overwhelming enemies and constant reinforcement make you want to get out fast.
+- Combat goal is not killing things
 - Environmental conditions.
 - Abilities and items combo with each other.
 - Cover is active and positional.
