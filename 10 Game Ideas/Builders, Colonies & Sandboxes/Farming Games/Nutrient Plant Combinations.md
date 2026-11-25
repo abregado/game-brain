@@ -1,3 +1,5 @@
+# Nutrient Plant Combination prototype
+## Data Structure
 Each Pot Prototype has
 - a number of slots
 - A set of string tags used to match it to customer desires
@@ -51,8 +53,10 @@ Decorator players will have the shop to decorate
 Base Building players will have the nursery to fill with stuff
 Social players will have customer interactions
 
-
 ## Customer desires
 Customers pick which combination of desires they have based on the DLC packs you own, but with heavy weights toward the plants you currently have.
 Traits you have now get 3x weight
-Traits that 
+Traits that plants you own could get in the future, or had the possibility of getting, are lower weight.
+Traits of plants you have never seen have weight zero.
+You can ask a customer to wait. Which adds their request to the quest log for later.
+Requests can be cancelled from the quest log, with no penalty.
